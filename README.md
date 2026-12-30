@@ -3,7 +3,7 @@
   <img src="./asset/banner.svg" alt="Banner" width="100%" />
 </div>
 
-Hi, I'm Isaac Chinwendu 👋
+Hi, I'm ISAAC CHINWENDU 👋
 Aspiring IT Infrastructure & Cybersecurity Professional
 
 Welcome to my GitHub!
