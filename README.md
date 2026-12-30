@@ -1,6 +1,7 @@
-<div align="center">
-  <img src=".Hi, I'm Isaac Chinwendu 👋
 
+<div align="center">
+  <img src="./asset/banner.svg" alt="Banner" width="100%" />
+</div>
 
 Aspiring IT Infrastructure & Cybersecurity Professional
 
