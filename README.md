@@ -1,61 +1,26 @@
+![Cover Banner](https://capsule-render.vercel.app/api?type=waving&color=0:1E1B4B,100:4C1D95&height=200&section=header&text=Samuel%20Nnadi&fontColor=FFFFFF&fontSize=50&fontAlignY=38&desc=Machine%20Learning%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20BI%20%E2%80%A2%20Salesforce&descAlignY=60&descSize=18)
 
-<div align="center">
-  <img src="./asset/banner.svg" alt="Banner" width="100%" />
-</div>
+**Building governance portals, data-driven web applications, and applied machine learning workflows.**
+# Hi, I'm ISAAC CHINWENDU
 
-Hi, I'm ISAAC CHINWENDU 👋
-Aspiring IT Infrastructure & Cybersecurity Professional
+Full-stack developer & machine learning builder based in London, UK.
 
-Welcome to my GitHub!
+![Snapshot](./repo-stats.svg)
 
-I'm building my technical career around IT infrastructure, computer networking, system administration and cybersecurity.
+| Stack | Activity |
+| --- | --- |
+| ![Languages](./lang-breakdown.svg) | ![Velocity](./commit-velocity.svg) |
 
-My approach is simple: Learn. Practise. Build. Document. Improve.
+![Capabilities](./core-focus.svg)
 
-🎯 My Technical Focus
+## Tech Stack
+- **Frontend:** React, Next.js, TypeScript, JavaScript, HTML/CSS
+- **Backend & APIs:** Node.js, Python, REST, Google Apps Script
+- **Data & ML:** PyTorch, TensorFlow, CNNs, XGBoost, Tableau, Power BI
+- **Cloud & Tools:** GitHub Actions, MongoDB, Firebase, Salesforce
 
-- 🌐 Networking: Cisco networking, TCP/IP, IP addressing, routing and switching.
-- 🖥️ System Administration: Windows administration, Linux and system management.
-- 🔐 Cybersecurity: Security fundamentals, network security, defensive security and system hardening.
-- 🐍 Python: IT automation, scripting and technical problem-solving.
-- 💻 C Programming: Programming fundamentals and computational thinking.
-- 🔧 Git & GitHub: Version control and technical documentation.
+## Featured Projects
+![Projects](./project-showcase.svg)
 
-🛠️ Technologies & Tools
-
-- Programming: C, Python
-- Operating Systems: Windows 11, Linux
-- Networking: Cisco Packet Tracer
-- Version Control: Git, GitHub
-- Development: Visual Studio Code, GCC
-
-📚 Current Learning Journey
-
-I'm developing my skills through structured learning and practical projects.
-
-My current priorities are:
-
-1. Strengthening networking fundamentals.
-2. Developing Linux and Windows administration skills.
-3. Improving Python programming and automation.
-4. Building practical cybersecurity knowledge.
-5. Developing professional Git and GitHub workflows.
-
-🚀 Projects
-
-- Foundation Computing Project: C programming assignments and practical exercises.
-- Cisco Networking Labs: Networking simulations and configuration exercises.
-- System Administration Labs: Windows and Linux administration exercises.
-- Cybersecurity Labs: Defensive security and investigation projects.
-- Python IT Automation: Python-based IT utilities.
-
-🤝 Let's Connect and Learn
-
-I'm interested in technology, continuous learning, practical problem-solving and collaborating with people passionate about IT infrastructure and cybersecurity.
-
-Organization. Creativity. Results.
-
-Building technical competence one project at a time.
-/asset/banner.svg" alt="Banner" width="100%" />
-</div>
-
+## Connect
+[GitHub](https://github.com/Samuelnnadi) · [LinkedIn](https://www.linkedin.com/) · [Email](mailto:your-email@example.com)
